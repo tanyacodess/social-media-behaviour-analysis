@@ -1,0 +1,19 @@
+platform,risk_category,count
+Facebook,Low Risk,13
+Facebook,Medium Risk,54
+Facebook,High Risk,105
+Instagram,Low Risk,15
+Instagram,Medium Risk,61
+Instagram,High Risk,93
+Snapchat,Low Risk,12
+Snapchat,Medium Risk,51
+Snapchat,High Risk,106
+TikTok,Low Risk,15
+TikTok,Medium Risk,59
+TikTok,High Risk,108
+Twitter,Low Risk,12
+Twitter,Medium Risk,56
+Twitter,High Risk,80
+YouTube,Low Risk,17
+YouTube,Medium Risk,48
+YouTube,High Risk,95

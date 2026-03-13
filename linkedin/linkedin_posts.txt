@@ -1,0 +1,100 @@
+=======================================================
+LINKEDIN POST — STORY-DRIVEN & VIRAL VERSION
+=======================================================
+
+🚨 I analysed 1,000+ social media users — and the results genuinely shocked me.
+
+Here's what the data revealed about our digital habits 👇
+
+━━━━━━━━━━━━━━━━━━━━━━
+📊 KEY FINDINGS
+━━━━━━━━━━━━━━━━━━━━━━
+
+📱 Average daily usage → 159 minutes
+😔 Most common emotion → SADNESS
+⚠️ High-risk addiction users → 58.7%
+📈 Usage-Addiction correlation → r = 0.895 (VERY STRONG)
+🏆 Most used platform → TikTok
+
+The scariest insight?
+Platform choice doesn't predict addiction (ANOVA p = 0.72)
+👉 It's HOW LONG you scroll — not WHERE — that hooks you.
+
+━━━━━━━━━━━━━━━━━━━━━━
+🔬 WHAT I BUILT
+━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Step 1 → Problem Definition & Dataset Collection
+✅ Step 2 → Data Cleaning with Pandas (zero missing values)
+✅ Step 3 → Exploratory Data Analysis (EDA)
+✅ Step 4 → Advanced Dark-Theme Visualizations
+✅ Step 5 → Statistical Testing (Pearson, ANOVA, Z-Score)
+✅ Step 6 → KMeans Clustering → 3 User Personas discovered
+✅ Step 7 → Power BI Interactive Dashboard
+✅ Step 8 → Professional Storytelling PDF Report
+
+━━━━━━━━━━━━━━━━━━━━━━
+🛠️ TECH STACK
+━━━━━━━━━━━━━━━━━━━━━━
+
+Python | Pandas | NumPy | Matplotlib
+Seaborn | Scikit-Learn | SciPy | Power BI
+
+━━━━━━━━━━━━━━━━━━━━━━
+💡 3 INSIGHTS THAT CHANGED MY PERSPECTIVE
+━━━━━━━━━━━━━━━━━━━━━━
+
+1️⃣ Every extra 30 mins of scrolling = +1 point on the addiction scale
+2️⃣ Users who feel SAD spend the MOST time online (feedback loop!)
+3️⃣ 18–25 year olds are the MOST vulnerable age group across ALL platforms
+
+#DataAnalysis #Python #PowerBI #DataScience #SocialMedia #MentalHealth
+#Analytics #MachineLearning #DataVisualization #Portfolio #FAANG #DataAnalyst
+
+=======================================================
+LINKEDIN POST — HOOK-FIRST & BOLD VERSION
+=======================================================
+
+We spend 159 minutes on social media every single day.
+And 58.7% of us are already HIGH RISK addicts.
+
+I ran the numbers. Here's the full picture. 🧵👇
+
+---
+
+🔴 FINDING 1 — Sadness drives MORE usage
+Users who reported Sadness as their dominant emotion spent the MOST time
+online. Social media is supposed to connect us — but the data says it's
+making us lonelier.
+
+🔴 FINDING 2 — Your platform doesn't matter, your time does
+ANOVA test result: p = 0.72 — statistically insignificant.
+Whether you're on TikTok or Facebook, the addiction mechanism is the same.
+
+🔴 FINDING 3 — Youth is the most at-risk group
+The 18–25 age bracket showed the highest usage, highest addiction scores,
+and highest proportion of High Risk users.
+
+---
+
+🛠️ HOW I BUILT THIS:
+1. Data Cleaning (Pandas)
+2. EDA — 3 layers of analysis
+3. Statistical Testing — Pearson r, ANOVA, Z-Score
+4. KMeans Clustering — 3 user personas
+5. Custom Engagement Score
+6. Power BI Dashboard — 3 interactive pages
+7. PDF Report — 8-chapter storytelling document
+
+#DataAnalysis #Python #PowerBI #SocialMedia #MentalHealth
+#DataScience #Analytics #Pandas #MachineLearning #Portfolio #FAANG
+
+=======================================================
+IMAGES TO UPLOAD WITH POST (in this order)
+=======================================================
+
+1. linkedin_cover.png       — Project banner/thumbnail
+2. linkedin_insights.png    — 7 key findings card
+3. linkedin_pipeline.png    — 7-step pipeline infographic
+4. linkedin_stats.png       — Stats spotlight
+5. linkedin_collage.png     — All 5 charts collage

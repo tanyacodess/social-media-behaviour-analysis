@@ -1,0 +1,113 @@
+=======================================================
+PROJECT NOTES — Social Media Behaviour Analysis
+=======================================================
+
+PROJECT TITLE: Decoding Social Media Behaviour
+SUBTITLE: What Makes Users Tick, Scroll & Stay Hooked?
+DATE: March 2025
+
+=======================================================
+DATASET
+=======================================================
+Source  : Kaggle — Social Media & Mental Health
+Link    : https://www.kaggle.com/datasets/souvikahmed071/social-media-and-mental-health
+Rows    : 1,000+
+Columns : 10
+Platforms: Instagram, TikTok, YouTube, Twitter, Facebook, Snapchat
+Emotions : Sadness, Happiness, Anxiety, Neutral, Boredom, Anger
+
+=======================================================
+KEY RESULTS
+=======================================================
+Most Used Platform       : TikTok
+Avg Daily Usage          : 159.3 minutes
+Most Addictive Platform  : Facebook
+High Risk Users          : 58.7%
+Most Common Emotion      : Sadness
+Pearson r (usage-addict) : 0.895 (Very Strong)
+ANOVA p-value            : 0.722 (Not Significant)
+Top Engaged Platform     : TikTok
+User Segments            : Casual / Moderate / Power Users
+
+=======================================================
+STEPS COMPLETED
+=======================================================
+Step 1 — Problem Statement & Dataset        ✅
+Step 2 — Data Cleaning                      ✅
+Step 3 — Exploratory Data Analysis          ✅
+Step 4 — Advanced Visualizations            ✅
+Step 5 — Statistical Analysis + ML          ✅
+Step 6 — Power BI Dashboard                 ✅
+Step 7 — PDF Report                         ✅
+GitHub README                               ✅
+LinkedIn Posts & Images                     ✅
+
+=======================================================
+FILES IN THIS PROJECT
+=======================================================
+
+data/
+  social_media_cleaned.csv         — Main cleaned dataset
+  powerbi_main.csv                 — Full data for Power BI
+  powerbi_platform_summary.csv     — Aggregated by platform
+  powerbi_age_summary.csv          — Aggregated by age group
+  powerbi_emotion_summary.csv      — Aggregated by emotion
+  powerbi_risk_summary.csv         — Risk levels per platform
+  powerbi_segment_summary.csv      — User segment profiles
+
+images/
+  addiction_dashboard.png          — Chart 1: Full addiction overview
+  behaviour_deepdive.png           — Chart 2: User behaviour analysis
+  mental_health_impact.png         — Chart 3: Emotion & mental health
+  advanced_analysis.png            — Chart 4: Stats + KMeans + Engagement
+  statistical_findings.png         — Chart 5: ANOVA, Pearson, Risk dist.
+
+linkedin/
+  linkedin_cover.png               — Banner image for post
+  linkedin_insights.png            — 7 insights card
+  linkedin_pipeline.png            — 7-step pipeline infographic
+  linkedin_stats.png               — Stats spotlight card
+  linkedin_collage.png             — All 5 charts collage
+  linkedin_posts.txt               — All post text versions
+
+report/
+  storytelling_report.pdf          — Final 8-chapter PDF report
+
+README.md                          — GitHub README
+requirements.txt                   — Python dependencies
+
+=======================================================
+TECH STACK
+=======================================================
+Language    : Python 3.10
+Libraries   : pandas, numpy, matplotlib, seaborn,
+              scikit-learn, scipy, reportlab, pillow
+Dashboard   : Power BI Desktop
+Notebook    : Jupyter Notebook
+Report      : ReportLab PDF
+
+=======================================================
+NEXT STEPS (Future Improvements)
+=======================================================
+[ ] Build Streamlit Web App
+[ ] Add Random Forest / XGBoost prediction model
+[ ] Expand to 10,000+ users dataset
+[ ] Add NLP sentiment analysis on post content
+[ ] Deploy on Streamlit Cloud
+[ ] Publish as LinkedIn Article
+
+=======================================================
+POWER BI DASHBOARD SETUP
+=======================================================
+1. Open Power BI Desktop
+2. Get Data → Load all 6 CSV files from data/ folder
+3. Apply dark theme (View → Themes → Executive Dark)
+4. Page 1: Executive Overview (KPIs + Donut + Bar + Line)
+5. Page 2: User Behaviour (Heatmap + Scatter + Stacked)
+6. Page 3: Mental Health (Gauge + Funnel + Stacked Bar)
+7. Add slicers: Platform, Gender, Age Group, Risk Level
+
+DAX Measures:
+  High Risk % = DIVIDE(COUNTROWS(FILTER(...,"High Risk")), COUNTROWS(...)) * 100
+  Engagement Score = AVERAGE(engagement_score)
+  Addiction Index = AVERAGE(addiction_level) / 10 * 100
